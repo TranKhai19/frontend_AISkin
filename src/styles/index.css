@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@100;200;300;400;500;600;700;800;900&display=swap');
+
+
+/* eslint-disable */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* stylelint-enable at-rule-no-unknown */
+
+/* Custom header styles */
+body {
+  @apply font-bevietnam;
+  font-family: "Be Vietnam Pro", sans-serif;
+  box-sizing: border-box;
+  background-color: white;
+}
+
+@layer base {
+  .font-bevietnam {
+    font-family: "Be Vietnam Pro", sans-serif;
+  }
+}
+
+header {
+  @apply sticky top-0 z-50 bg-gradient-to-r from-white to-blue-50 shadow-sm;
+}
+
+.btn-outline {
+  @apply px-5 py-2 border border-sky-500 text-sky-500 rounded-full transition hover:bg-sky-50;
+}
+
+.btn-primary {
+  @apply px-5 py-2 bg-sky-500 text-white rounded-full transition hover:bg-sky-600;
+}
+
+.nav-link {
+  @apply hover:text-sky-600 transition;
+}
+
+.nav-active {
+  @apply px-4 py-1 border border-sky-500 text-sky-500 rounded-full;
+}
